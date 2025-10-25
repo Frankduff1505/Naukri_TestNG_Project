@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-25T21:24:24 IST" name="Suite" finished-at="2025-10-25T21:25:10 IST" duration-ms="46410">
+    <groups>
+    </groups>
+    <test started-at="2025-10-25T21:24:24 IST" name="Test" finished-at="2025-10-25T21:25:10 IST" duration-ms="46410">
+      <class name="com.runner.NaukriRunner">
+        <test-method is-config="true" signature="reportStart()[pri:0, instance:com.runner.NaukriRunner@5890e879]" started-at="2025-10-25T21:24:23 IST" name="reportStart" finished-at="2025-10-25T21:24:24 IST" duration-ms="837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportStart -->
+        <test-method is-config="true" signature="browserLaunch()[pri:0, instance:com.runner.NaukriRunner@5890e879]" started-at="2025-10-25T21:24:24 IST" name="browserLaunch" finished-at="2025-10-25T21:24:49 IST" duration-ms="24627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method signature="loginNaukri()[pri:0, instance:com.runner.NaukriRunner@5890e879]" started-at="2025-10-25T21:24:49 IST" name="loginNaukri" finished-at="2025-10-25T21:25:08 IST" duration-ms="18938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginNaukri -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.runner.NaukriRunner@5890e879]" started-at="2025-10-25T21:25:09 IST" name="closeBrowser" finished-at="2025-10-25T21:25:10 IST" duration-ms="1200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="reportEnd()[pri:0, instance:com.runner.NaukriRunner@5890e879]" started-at="2025-10-25T21:25:11 IST" name="reportEnd" finished-at="2025-10-25T21:25:22 IST" duration-ms="11236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportEnd -->
+      </class> <!-- com.runner.NaukriRunner -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
